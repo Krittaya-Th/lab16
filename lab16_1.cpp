@@ -93,11 +93,11 @@ void findRowSum(const double *Y,double *Z,int N,int M){
     }
 }
 
-void findColSum(const double *Y,double *Z,int N,int M){
+void findColSum(const double *A,double *Z,int N,int M){
     for(int i=0;i<M;i++){
         *(Z+i)=0;
         for(int j=0;j<N;j++){
-            *(Z+i) +=*(Y+i+(j*M));
+            *(Z+i) +=*(A+i+(j*M));
         }
     }
 }
